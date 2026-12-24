@@ -1,0 +1,11 @@
+{
+  "name": "together-hymn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "同颂：YouTube 聚会歌单生成器",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "dev": "python3 -m http.server 3000 --directory dist"
+  }
+}
